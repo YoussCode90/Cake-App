@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cake Recipe App</title>
+    <link rel="stylesheet" href="styles.css">
+    <script type="module" src="main.js"></script>
+</head>
+<body class="mainBody">
+    
+    <!--Header-->
+    <div class="header">
+        <div class="logoDiv">
+            <a href="index.html">
+                <img src="./assets/logo/cakeLogo.png" class="logo-cake" alt="logo of a cake" />
+            </a>
+        </div>
+
+        <nav class="nav-container">
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="search.html">Cake App</a></li>
+                <li><a href="favo.html">Favorites</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <!--Achtergrondvideo-->
+    <section class="introVid">
+        <video autoplay muted loop playsinline class="small-video">
+            <source src="./assets/video/CakeApp - EntreeVid.mp4" type="video/mp4">
+            Your browser does not support the video.
+        </video>
+    </section>
+
+    <main>
+        <h1 class="maintitle">Your Favorite Recipes</h1>
+        
+        <div class="errorMsg" id="errorMsg"></div>
+        <div class="favoriteContainer" id="favoriteContainer"></div>
+        
+        <dialog class="receptDialog" id="receptDialog">
+            <button type="button" class="closeBtn" id="closeBtn">X</button>
+            <div class="dialogContent" id="dialogContent"></div>
+        </dialog>
+    </main>
+    
+</body>
+</html>

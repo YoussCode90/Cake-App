@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cake Recipe App</title>
+    <link rel="stylesheet" href="styles.css">
+    <script type="module" src="main.js"></script>
+</head>
+<body class="mainBody">
+    
+    <!--Header-->
+    <div class="header">
+        <div class="logoDiv">
+            <a href="index.html">
+                <img src="./assets/logo/cakeLogo.png" class="logo-cake" alt="logo of a cake" />
+            </a>
+        </div>
+
+        <nav class="nav-container">
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="search.html">Cake App</a></li>
+                <li><a href="favo.html">Favorites</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <!--Achtergrondvideo-->
+    <section class="introVid">
+        <video autoplay muted loop playsinline class="small-video">
+            <source src="./assets/video/CakeApp - EntreeVid.mp4" type="video/mp4">
+            Your browser does not support the video.
+        </video>
+    </section>
+
+    <main>
+        <h1 class="maintitle">Find your favorite recipe!</h1>
+
+        <div class="searchBar">
+
+            <div class="radioOptions">
+                <label for="authorOption">Author</label>
+                <input type="radio" name="keuze" class="option" value="auteur" required>
+
+                <label for="recipesOption">Recipes</label>
+                <input type="radio" name="keuze" class="option" value="recept" required>
+
+                <label for="ingredientOption">Ingredient</label>
+                <input type="radio" name="keuze" class="option" value="ingredient" required>
+            </div>
+
+            <input type="text" id="searchBox" class="searchBox" placeholder="Search for..." required>
+            <button type="button" class="searchBtn" id="searchBtn">Search</button>
+            <div class="cakeMotto">
+                <p class="intro-text">Treat yourself! Try fluffy cakes, rich chocolate brownies, creamy cheesecakes & more sweet delights!</p>
+            </div>
+
+
+            <div class="errorMsg" id="errorMsg"></div>
+
+            <div class="receptContainer" id="receptContainer">
+
+            </div>
+
+            <dialog class="receptDialog" id="receptDialog">
+                <button type="button" class="closeBtn" id="closeBtn">X</button>
+                <div class="dialogContent" id="dialogContent"></div>
+            </dialog>
+        </div>
+    </main>
+
+
+</body>
+</html>
